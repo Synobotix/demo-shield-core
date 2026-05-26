@@ -1,0 +1,88 @@
+site_name: Shield Core Documentation
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: deep purple
+    accent: indigo
+  features:
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Vision:
+      - Overview: vision/index.md
+      - Mission: vision/mission.md
+      - System Philosophy: vision/system-philosophy.md
+      - Reliability Principles: vision/reliability-principles.md
+  - User Guide:
+      - Overview: engineering/user-guide/index.md
+      - Installation: engineering/user-guide/installation.md
+      - Quick Start: engineering/user-guide/quickstart.md
+      - CLI Reference: engineering/user-guide/cli.md
+      - Scenarios: engineering/user-guide/scenarios.md
+      - Simulation: engineering/user-guide/simulation.md
+  - Architecture:
+      - Overview: architecture/index.md
+      - Hexagonal Architecture: architecture/hexagonal-architecture.md
+      - Domain Boundaries: architecture/domain-boundaries.md
+      - Runtime Model: architecture/runtime-model.md
+      - C4 Models:
+          - Level 1 — Context: architecture/c4/L1-context.md
+          - Level 2 — Containers: architecture/c4/L2-containers.md
+          - Level 3 — Components: architecture/c4/L3-components.md
+          - Level 4 — Code: architecture/c4/code-safety-monitor.md
+          - Level 4 — Code: architecture/c4/code-failure-detection.md
+          - Level 4 — Code: architecture/c4/code-mission-state-machine.md
+          - Level 4 — Code: architecture/c4/code-recovery-manager.md
+      - Specifications (NLSpecs):
+          - Safety Monitor: architecture/specs/safety-monitor.nlspec.md
+          - Failure Detection: architecture/specs/failure-detection.nlspec.md
+          - Mission State Machine: architecture/specs/mission-state-machine.nlspec.md
+          - Recovery Strategy: architecture/specs/recovery-strategy.nlspec.md
+          - Diagnostics Engine: architecture/specs/diagnostics-engine.nlspec.md
+          - Policy Engine: architecture/specs/policy-engine.nlspec.md
+      - ADRs: architecture/adr/
+  - Engineering:
+      - Standards: engineering/standards.md
+      - Newcomer Guide: engineering/newcomer_guide.md
+      - Tooling:
+          - Overview: engineering/tooling/index.md
+          - Build: engineering/tooling/build.md
+          - CI: engineering/tooling/ci.md
+          - CI Policy: engineering/tooling/ci-policy.md
+          - Monitoring: engineering/tooling/monitoring.md
+          - Documentation Rules: engineering/tooling/documentation-rules.md
+          - Tests — Unit: engineering/tooling/testing/unitest.md
+          - Tests — E2E: engineering/tooling/testing/e2e_tests.md
+  - Governance:
+      - Overview: governance/quickstart.md
+      - Change Levels: governance/levels.md
+      - Workflows: governance/workflows.md
+      - Authority Map: governance/authority-map.md
+      - Review Process: governance/review-process.md
+      - Records Policy: governance/records-policy.md
+      - Traceability Matrix: governance/traceability-matrix.md
+      - AI Policy: governance/ai-policy.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - plantuml_markdown:
+      server: https://www.plantuml.com/plantuml
+      format: svg
+
+extra_css:
+  - assets/stylesheets/nav.css
+
+extra_javascript:
+  - assets/javascripts/zoom.js
