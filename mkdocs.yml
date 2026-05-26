@@ -66,6 +66,9 @@ nav:
       - Records Policy: governance/records-policy.md
       - Traceability Matrix: governance/traceability-matrix.md
       - AI Policy: governance/ai-policy.md
+      - AI Controls: governance/ai-controls.md
+      - AI Risk Register: governance/ai-risk-register.md
+      - AI Incident Log: governance/ai-incidents.md
 
 markdown_extensions:
   - admonition

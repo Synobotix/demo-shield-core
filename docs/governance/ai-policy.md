@@ -21,8 +21,7 @@ This policy applies to all AI systems used in the development, testing, document
 
 | System | Provider | Model | Version | Purpose |
 |--------|----------|-------|---------|---------|
-| OpenCode (primary agent) | — | Big Pickle / LLM backend | Current | Code generation, documentation, governance enforcement |
-| LLM backend | TBD (Anthropic / OpenAI) | Claude / GPT | Latest stable | Natural language processing, code synthesis |
+| OpenCode | OpenCode AI | big-pickle | Current | Code generation, documentation, governance enforcement |
 
 All AI systems must be registered in this inventory before use.
 
